@@ -80,7 +80,7 @@ Features:
  - Automap rotation and overlay
  - Textured automap
  - Support for up to 256 logical CPUs in software rendering mode
- - wav, flac and ogg sound effects inside wad
+ - wav, flac, ogg and voc sound effects inside wad
  - Almost all BOOM features
  - Limit removing engine
  - Support v5 GL-Nodes
