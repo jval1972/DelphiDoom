@@ -2851,7 +2851,7 @@ var
 begin
   if gamemode = shareware then
   begin
-    I_Warning('G_CmdTestMap(): Can not use this command with the shareware version.'#13#10);
+    I_Warning('G_CmdTestMap(): You can not use this command with the shareware version.'#13#10);
     exit;
   end;
 
